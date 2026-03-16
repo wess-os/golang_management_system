@@ -33,7 +33,7 @@ Follow these steps to run the project locally.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/wess-os/golang_management_system.git](https://github.com/wess-os/golang_management_system.git)
+   git clone https://github.com/wess-os/golang_management_system.git
    cd golang_management_system
 
 2. **Set up Environment Variables:**
